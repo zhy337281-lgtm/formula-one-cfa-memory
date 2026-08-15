@@ -4,7 +4,7 @@ Public, mobile-friendly gateway for the trilingual Formula One study platform an
 
 ## Live services
 
-- Study platform: <https://formula-one-cfa-memory.howardsuu.chatgpt.site/>
+- Study platform: <https://cfa.haoyangzou.com/>
 - Financial strategy game: <https://portfolio-panic.howardsuu.chatgpt.site/>
 
 This repository hosts a static public entry page through GitHub Pages. Account login, saved progress, AI functions, uploads and multiplayer features continue to run on the application backend.
